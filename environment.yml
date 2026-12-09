@@ -71,4 +71,3 @@ dependencies:
       - urllib3==2.6.3
       - werkzeug==3.1.6
       - zipp==3.23.0
-prefix: C:\Users\teddy\anaconda3\envs\SDC_plotly_310
